@@ -1,0 +1,34 @@
+{
+ "files": {
+  "focus.json": {
+   "sha256": "0fe707afdd4954292288970bfc703ffbcb473a6ac9a9f03ef514dce30312da1a",
+   "size": 2259
+  },
+  "iv_rows.csv": {
+   "sha256": "a38e0238ce8f9f754bbda52d029716623ce0f975801e51ef21979767f7b93b66",
+   "size": 2287
+  },
+  "levels.json": {
+   "sha256": "0ea31f2a18ce1056778a8228a7b70a4ab5370e029ff67bf7c355a98a95049557",
+   "size": 97961
+  }
+ },
+ "kind": "focus",
+ "provenance": {
+  "built_from": "2026-12-16",
+  "code_commit": "77535588d5a2ac1484fc23ffecfd5a5a16d9fc66",
+  "iv_history_sha256": "f3c241d39d482329fe36ea59adb586b6b7a293ed57e23eb8acfc7b91554abce7",
+  "iv_history_size": 97266,
+  "routine": "trig_01EUa31y41kKS4WuJqBXJwWN",
+  "sources": {
+   "focus": "/mnt/project-files/options-tab/data/focus/2026-12-17.json",
+   "iv_history": "/mnt/project-files/options-tab/data/iv_history.csv",
+   "levels": "/mnt/project-files/options-tab/data/levels/2026-12-17.json"
+  }
+ },
+ "replaces": null,
+ "schema": "options-funnel/seal",
+ "schema_version": 1,
+ "sealed_at": "2026-12-16T21:55:41+00:00",
+ "session": "2026-12-17"
+}

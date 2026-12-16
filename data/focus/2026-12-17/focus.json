@@ -1,0 +1,111 @@
+{
+ "session": "2026-12-17",
+ "built_from": "2026-12-16",
+ "picked_at": "2026-12-16T21:54:48+00:00",
+ "method": "Nearest level in ATRs, option activity and range, from the close; SPY always included.",
+ "items": [
+  {
+   "symbol": "NVDA",
+   "bias": "breakout",
+   "why": "Closed 0.1 ATR under resistance; close strong; option volume 1.0x normal.",
+   "close": 123.07,
+   "atr": 7.14,
+   "resistance": {
+    "price": 123.88,
+    "name": "PWL/PDH/PML"
+   },
+   "support": {
+    "price": 118.26,
+    "name": "PDL/WTDL"
+   },
+   "breakout_above": 123.88,
+   "hold_above": 118.26,
+   "target_up": {
+    "price": 129.67,
+    "name": "WTDH"
+   },
+   "target_down": null,
+   "score": 5.254,
+   "rank": 1
+  },
+  {
+   "symbol": "AMD",
+   "bias": "breakout",
+   "why": "Closed 0.2 ATR under resistance; close strong; option volume 1.0x normal.",
+   "close": 454.16,
+   "atr": 30.07,
+   "resistance": {
+    "price": 460.32,
+    "name": "PDH/WTDH"
+   },
+   "support": {
+    "price": 446.5,
+    "name": "PWH/MA200"
+   },
+   "breakout_above": 460.32,
+   "hold_above": 446.5,
+   "target_up": {
+    "price": 495.2,
+    "name": "SUPPLY/MA50"
+   },
+   "target_down": {
+    "price": 429.94,
+    "name": "PDL"
+   },
+   "score": 5.072,
+   "rank": 2
+  },
+  {
+   "symbol": "META",
+   "bias": "breakout",
+   "why": "Closed 0.1 ATR under resistance; close strong; option volume 0.8x normal.",
+   "close": 677.97,
+   "atr": 25.7,
+   "resistance": {
+    "price": 681.21,
+    "name": "PDH"
+   },
+   "support": {
+    "price": 662.0,
+    "name": "PDL"
+   },
+   "breakout_above": 681.21,
+   "hold_above": 662.0,
+   "target_up": {
+    "price": 715.58,
+    "name": "SUPPLY"
+   },
+   "target_down": {
+    "price": 648.45,
+    "name": "PMH/MA50"
+   },
+   "score": 5.02,
+   "rank": 3
+  },
+  {
+   "symbol": "SPY",
+   "bias": "breakout",
+   "why": "Closed 0.2 ATR under resistance; close strong; option volume 1.0x normal.",
+   "close": 696.12,
+   "atr": 10.91,
+   "resistance": {
+    "price": 698.62,
+    "name": "PDH"
+   },
+   "support": {
+    "price": 686.75,
+    "name": "PML/PDL/WTDL"
+   },
+   "breakout_above": 698.62,
+   "hold_above": 686.75,
+   "target_up": {
+    "price": 711.64,
+    "name": "WTDH"
+   },
+   "target_down": null,
+   "score": 4.299,
+   "rank": 4
+  }
+ ],
+ "premarket": null
+}
