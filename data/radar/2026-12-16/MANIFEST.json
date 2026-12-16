@@ -1,0 +1,36 @@
+{
+ "files": {
+  "edition.json": {
+   "sha256": "35874bcf1c08b19f81813a36b1ba3c474e2e8ba26781c062ed3ab601da222468",
+   "size": 21253
+  },
+  "nasdaqlisted.txt": {
+   "sha256": "8ba4f3c08eb6a6f99816b888b3a8e39b4edabbee625b2ae2bd7de4267bd53b52",
+   "size": 346944
+  },
+  "otherlisted.txt": {
+   "sha256": "3b6ad34129ff04f9b47fd30ddaf731ad082425259858c024cb63955f7f1c60c9",
+   "size": 546093
+  }
+ },
+ "kind": "radar",
+ "provenance": {
+  "code_commit": "77535588d5a2ac1484fc23ffecfd5a5a16d9fc66",
+  "directory_fetched_at": "2026-12-16T10:38:04+00:00",
+  "directory_source": "nasdaqtrader.com/dynamic/SymDir",
+  "http_status": 200,
+  "routine": "trig_01B1TN3d4x7dZ3Wxad2LmYgb",
+  "sent_at": "2026-12-16T10:37:58Z",
+  "skill_sha256": "4f082a08380ec07ef94566edd1a50c61776ae643a39b7bbea33ca2f847b68517",
+  "skill_size": 103875,
+  "sources": {
+   "edition": "/mnt/project-files/radar-dashboard/outbox/2026-12-16.json",
+   "skill": "/mnt/project-files/skills/pre-market-radar.skill"
+  }
+ },
+ "replaces": null,
+ "schema": "options-funnel/seal",
+ "schema_version": 1,
+ "sealed_at": "2026-12-16T10:38:04+00:00",
+ "session": "2026-12-16"
+}
