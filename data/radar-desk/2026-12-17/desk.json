@@ -1,0 +1,332 @@
+{
+ "coverage": {
+  "desk_names": 12,
+  "focus_names": 4,
+  "radar_calendar_has_earnings": true,
+  "radar_covered": 12
+ },
+ "inputs": {
+  "edition_sha256": "f66c295d3099cd73bb85c87e48b2d568e09520f996c531ec37b2dd77643597d1",
+  "focus_folder": "2026-12-17",
+  "focus_sha256": "0fe707afdd4954292288970bfc703ffbcb473a6ac9a9f03ef514dce30312da1a",
+  "radar_folder": "2026-12-17",
+  "wt_commit": "4a1bf6eb35abf0dd1063986a3760c1470064aa85"
+ },
+ "macro_in_hold": [],
+ "names": [
+  {
+   "desk_levels": null,
+   "earnings": {
+    "csv_dates": [],
+    "next": null,
+    "radar_dates": [],
+    "sources_agree": true
+   },
+   "flags": [],
+   "focus": false,
+   "level_gap_atr": null,
+   "radar": {
+    "chart_grade": null,
+    "evidence_grade": null,
+    "lists": [
+     "mega_cap_options"
+    ],
+    "resistance": 333.85,
+    "risk_tag": false,
+    "support": 325.81
+   },
+   "symbol": "AAPL"
+  },
+  {
+   "desk_levels": {
+    "atr": 30.07,
+    "resistance": 460.32,
+    "support": 446.5
+   },
+   "earnings": {
+    "csv_dates": [],
+    "next": null,
+    "radar_dates": [],
+    "sources_agree": true
+   },
+   "flags": [],
+   "focus": true,
+   "level_gap_atr": {
+    "resistance": 0.86,
+    "support": 0.23
+   },
+   "radar": {
+    "chart_grade": 2,
+    "evidence_grade": 2,
+    "lists": [
+     "daily_radar"
+    ],
+    "resistance": 486.19,
+    "risk_tag": false,
+    "support": 453.3
+   },
+   "symbol": "AMD"
+  },
+  {
+   "desk_levels": null,
+   "earnings": {
+    "csv_dates": [],
+    "next": null,
+    "radar_dates": [],
+    "sources_agree": true
+   },
+   "flags": [],
+   "focus": false,
+   "level_gap_atr": null,
+   "radar": {
+    "chart_grade": null,
+    "evidence_grade": null,
+    "lists": [
+     "breakout_watch",
+     "mega_cap_options"
+    ],
+    "resistance": 253.46,
+    "risk_tag": false,
+    "support": 249.89
+   },
+   "symbol": "AMZN"
+  },
+  {
+   "desk_levels": null,
+   "earnings": {
+    "csv_dates": [],
+    "next": null,
+    "radar_dates": [],
+    "sources_agree": true
+   },
+   "flags": [],
+   "focus": false,
+   "level_gap_atr": null,
+   "radar": {
+    "chart_grade": null,
+    "evidence_grade": null,
+    "lists": [
+     "breakout_watch"
+    ],
+    "resistance": 365.99,
+    "risk_tag": false,
+    "support": 356.43
+   },
+   "symbol": "AVGO"
+  },
+  {
+   "desk_levels": null,
+   "earnings": {
+    "csv_dates": [],
+    "next": null,
+    "radar_dates": [],
+    "sources_agree": true
+   },
+   "flags": [],
+   "focus": false,
+   "level_gap_atr": null,
+   "radar": {
+    "chart_grade": null,
+    "evidence_grade": null,
+    "lists": [
+     "mega_cap_options",
+     "support_plays"
+    ],
+    "resistance": 296.71,
+    "risk_tag": false,
+    "support": 264.22
+   },
+   "symbol": "GOOGL"
+  },
+  {
+   "desk_levels": {
+    "atr": 25.7,
+    "resistance": 681.21,
+    "support": 662.0
+   },
+   "earnings": {
+    "csv_dates": [],
+    "next": null,
+    "radar_dates": [],
+    "sources_agree": true
+   },
+   "flags": [],
+   "focus": true,
+   "level_gap_atr": {
+    "resistance": 0.19,
+    "support": -0.7
+   },
+   "radar": {
+    "chart_grade": null,
+    "evidence_grade": null,
+    "lists": [
+     "breakout_watch",
+     "mega_cap_options"
+    ],
+    "resistance": 686.08,
+    "risk_tag": false,
+    "support": 643.98
+   },
+   "symbol": "META"
+  },
+  {
+   "desk_levels": null,
+   "earnings": {
+    "csv_dates": [],
+    "next": null,
+    "radar_dates": [],
+    "sources_agree": true
+   },
+   "flags": [],
+   "focus": false,
+   "level_gap_atr": null,
+   "radar": {
+    "chart_grade": null,
+    "evidence_grade": null,
+    "lists": [
+     "mega_cap_options"
+    ],
+    "resistance": 433.7,
+    "risk_tag": false,
+    "support": 392.32
+   },
+   "symbol": "MSFT"
+  },
+  {
+   "desk_levels": {
+    "atr": 7.14,
+    "resistance": 123.88,
+    "support": 118.26
+   },
+   "earnings": {
+    "csv_dates": [],
+    "next": null,
+    "radar_dates": [],
+    "sources_agree": true
+   },
+   "flags": [
+    "LEVELS_DISAGREE"
+   ],
+   "focus": true,
+   "level_gap_atr": {
+    "resistance": 7.17,
+    "support": null
+   },
+   "radar": {
+    "chart_grade": 2,
+    "evidence_grade": 2,
+    "lists": [
+     "daily_radar",
+     "mega_cap_options"
+    ],
+    "resistance": 175.09,
+    "risk_tag": false,
+    "support": null
+   },
+   "symbol": "NVDA"
+  },
+  {
+   "desk_levels": null,
+   "earnings": {
+    "csv_dates": [],
+    "next": null,
+    "radar_dates": [],
+    "sources_agree": true
+   },
+   "flags": [],
+   "focus": false,
+   "level_gap_atr": null,
+   "radar": {
+    "chart_grade": null,
+    "evidence_grade": null,
+    "lists": [
+     "mega_cap_options"
+    ],
+    "resistance": 188.37,
+    "risk_tag": false,
+    "support": 177.77
+   },
+   "symbol": "PLTR"
+  },
+  {
+   "desk_levels": null,
+   "earnings": {
+    "csv_dates": [],
+    "next": null,
+    "radar_dates": [],
+    "sources_agree": true
+   },
+   "flags": [],
+   "focus": false,
+   "level_gap_atr": null,
+   "radar": {
+    "chart_grade": null,
+    "evidence_grade": null,
+    "lists": [
+     "mega_cap_options"
+    ],
+    "resistance": 674.64,
+    "risk_tag": false,
+    "support": 632.6
+   },
+   "symbol": "QQQ"
+  },
+  {
+   "desk_levels": {
+    "atr": 10.91,
+    "resistance": 698.62,
+    "support": 686.75
+   },
+   "earnings": {
+    "csv_dates": [],
+    "next": null,
+    "radar_dates": [],
+    "sources_agree": true
+   },
+   "flags": [],
+   "focus": true,
+   "level_gap_atr": {
+    "resistance": -0.07,
+    "support": 0.0
+   },
+   "radar": {
+    "chart_grade": null,
+    "evidence_grade": null,
+    "lists": [
+     "mega_cap_options"
+    ],
+    "resistance": 697.84,
+    "risk_tag": false,
+    "support": 686.75
+   },
+   "symbol": "SPY"
+  },
+  {
+   "desk_levels": null,
+   "earnings": {
+    "csv_dates": [],
+    "next": null,
+    "radar_dates": [],
+    "sources_agree": true
+   },
+   "flags": [],
+   "focus": false,
+   "level_gap_atr": null,
+   "radar": {
+    "chart_grade": null,
+    "evidence_grade": null,
+    "lists": [
+     "mega_cap_options"
+    ],
+    "resistance": 364.18,
+    "risk_tag": false,
+    "support": 347.87
+   },
+   "symbol": "TSLA"
+  }
+ ],
+ "next_session": "2026-12-18",
+ "schema": "options-funnel/radar-desk",
+ "schema_version": 1,
+ "session": "2026-12-17"
+}
