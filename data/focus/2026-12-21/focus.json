@@ -1,0 +1,117 @@
+{
+ "session": "2026-12-21",
+ "built_from": "2026-12-18",
+ "picked_at": "2026-12-18T21:54:14+00:00",
+ "method": "Nearest level in ATRs, option activity and range, from the close; SPY always included.",
+ "items": [
+  {
+   "symbol": "PLTR",
+   "bias": "breakout",
+   "why": "Closed 0.2 ATR under resistance; close strong; option volume 1.8x normal.",
+   "close": 204.34,
+   "atr": 8.53,
+   "resistance": {
+    "price": 205.97,
+    "name": "SUPPLY/PDH/PWH"
+   },
+   "support": {
+    "price": 194.16,
+    "name": "PDL"
+   },
+   "breakout_above": 205.97,
+   "hold_above": 194.16,
+   "target_up": {
+    "price": 212.94,
+    "name": "52WH"
+   },
+   "target_down": {
+    "price": 187.55,
+    "name": "PMH"
+   },
+   "score": 5.875,
+   "rank": 1
+  },
+  {
+   "symbol": "AAPL",
+   "bias": "breakout",
+   "why": "Closed 0.1 ATR under resistance; close strong; option volume 1.4x normal.",
+   "close": 337.83,
+   "atr": 6.77,
+   "resistance": {
+    "price": 338.8,
+    "name": "PDH"
+   },
+   "support": {
+    "price": 329.9,
+    "name": "DEMAND"
+   },
+   "breakout_above": 338.8,
+   "hold_above": 329.9,
+   "target_up": {
+    "price": 344.9,
+    "name": "MA20/MA50"
+   },
+   "target_down": {
+    "price": 326.36,
+    "name": "PDL"
+   },
+   "score": 5.065,
+   "rank": 2
+  },
+  {
+   "symbol": "NVDA",
+   "bias": "support",
+   "why": "Closed 0.2 ATR above support; close strong; option volume 1.0x normal.",
+   "close": 141.29,
+   "atr": 7.8,
+   "resistance": {
+    "price": 174.14,
+    "name": "MA50"
+   },
+   "support": {
+    "price": 139.4,
+    "name": "MA20"
+   },
+   "breakout_above": 174.14,
+   "hold_above": 139.4,
+   "target_up": {
+    "price": 198.93,
+    "name": "MA200/SUPPLY"
+   },
+   "target_down": {
+    "price": 134.58,
+    "name": "PDL"
+   },
+   "score": 4.972,
+   "rank": 3
+  },
+  {
+   "symbol": "SPY",
+   "bias": "breakout",
+   "why": "Closed 0.7 ATR under resistance; close strong; option volume 1.0x normal.",
+   "close": 727.31,
+   "atr": 12.13,
+   "resistance": {
+    "price": 735.88,
+    "name": "MA200"
+   },
+   "support": {
+    "price": 718.08,
+    "name": "MA20"
+   },
+   "breakout_above": 735.88,
+   "hold_above": 718.08,
+   "target_up": {
+    "price": 742.0,
+    "name": "MA50"
+   },
+   "target_down": {
+    "price": 686.75,
+    "name": "PML/PWL"
+   },
+   "score": 3.453,
+   "rank": 4
+  }
+ ],
+ "premarket": null
+}
